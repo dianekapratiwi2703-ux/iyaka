@@ -1,0 +1,1867 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IYANKA — Revana Blouse | Editorial Luxury Collection</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond, Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              sand: {
+                50: "#FCFBF9",
+                100: "#F7F3EE", // Warm Sand primary canvas
+                200: "#EAE0D3", // Warm Sand secondary surface
+                300: "#D6C5B2",
+                400: "#B8A086",
+              },
+              mahogany: {
+                DEFAULT: "#3E2723", // Deep Mahogany primary dark accent
+                light: "#5D4037",
+                dark: "#251512",
+                warm: "#4A2C2A",
+              },
+              burgundy: {
+                DEFAULT: "#6D213C", // Rich Burgundy signature CTA
+                hover: "#53172C",
+                light: "#8E3554",
+                soft: "#F6ECEF",
+              },
+              coolgrey: {
+                DEFAULT: "#9EA3A8", // Soft Cool Grey neutral accent
+                light: "#CFD4D9",
+                dark: "#63686E",
+              },
+              gold: {
+                DEFAULT: "#C5A059",
+                light: "#E3C78C",
+                dark: "#9C7A38",
+              },
+            },
+            fontFamily: {
+              serif: [
+                '"Cormorant Garamond"',
+                '"Playfair Display"',
+                "Georgia",
+                "serif",
+              ],
+              sans: ['"Plus Jakarta Sans"', "sans-serif"],
+            },
+            boxShadow: {
+              editorial: "0 24px 60px -15px rgba(37, 21, 18, 0.14)",
+              card: "0 12px 32px -12px rgba(62, 39, 35, 0.08)",
+              floating: "0 18px 40px -10px rgba(109, 33, 60, 0.25)",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        background-color: #f7f3ee;
+        color: #3e2723;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        overflow-x: hidden;
+      }
+
+      /* Subtle paper grain & depth */
+      .editorial-grid-bg {
+        background-image: radial-gradient(
+          rgba(62, 39, 35, 0.06) 1px,
+          transparent 1px
+        );
+        background-size: 24px 24px;
+      }
+
+      /* Smooth image transitions */
+      .photo-transition {
+        transition:
+          opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+          transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      /* Marquee animation */
+      @keyframes editorialMarquee {
+        0% {
+          transform: translateX(0%);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+      .animate-editorial-marquee {
+        display: flex;
+        width: max-content;
+        animation: editorialMarquee 32s linear infinite;
+      }
+      .animate-editorial-marquee:hover {
+        animation-play-state: paused;
+      }
+
+      /* Glass header */
+      .glass-header {
+        background: rgba(247, 243, 238, 0.86);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+      }
+
+      /* Toast pop-in */
+      @keyframes toastPop {
+        from {
+          opacity: 0;
+          transform: translateY(14px) scale(0.98);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+      .toast-pop {
+        animation: toastPop 0.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f7f3ee;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #d6c5b2;
+        border-radius: 999px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #6d213c;
+      }
+    </style>
+  </head>
+  <body
+    class="antialiased selection:bg-burgundy selection:text-sand-100 editorial-grid-bg"
+  >
+    <!-- Top Announcement Bar -->
+    <div
+      class="bg-mahogany-dark text-sand-100 text-xs sm:text-sm py-2.5 px-4 border-b border-gold/20"
+    >
+      <div
+        class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left"
+      >
+        <div
+          class="bg-espresso text-cream text-[11px] sm:text-xs tracking-[0.18em] uppercase py-2.5 px-4 text-center font-medium"
+        >
+          Koleksi Eksklusif IYANKA — Gratis Ongkir &amp; Pengiriman Seluruh
+          Indonesia
+        </div>
+        <div class="hidden md:flex items-center gap-4 text-xs text-sand-200/80">
+          <a
+            id="top-wa-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hover:text-gold-light transition"
+            >WhatsApp Admin</a
+          >
+          <span>•</span>
+          <a
+            id="top-tiktok-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hover:text-gold-light transition"
+            >TikTok Shop</a
+          >
+          <span>•</span>
+          <a
+            id="top-shopee-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hover:text-gold-light transition"
+            >Official Shopee</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Sticky Editorial Navigation -->
+    <header class="sticky top-0 z-40 glass-header border-b border-sand-300/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+          <!-- Mobile Menu Trigger -->
+          <button
+            id="mobile-menu-toggle"
+            aria-label="Buka Menu"
+            class="md:hidden p-2.5 rounded-xl text-mahogany hover:bg-sand-200/80 transition"
+          >
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+
+          <!-- Brand Logo -->
+          <a href="#" class="flex items-center gap-3 group">
+            <div>
+              <span
+                class="font-serif text-2xl sm:text-3xl font-semibold tracking-[0.2em] text-mahogany block leading-none"
+                >IYANKA</span
+              >
+              <span
+                class="text-[9px] uppercase tracking-[0.3em] text-mahogany-light block mt-1"
+                >Editorial Wardrobe</span
+              >
+            </div>
+          </a>
+
+          <!-- Desktop Navigation -->
+          <nav
+            class="hidden md:flex items-center gap-8 text-sm font-medium text-mahogany/85"
+          >
+            <a
+              href="#galeri-warna"
+              class="hover:text-burgundy transition py-1.5"
+              >Galeri & Order</a
+            >
+            <a href="#keunggulan" class="hover:text-burgundy transition py-1.5"
+              >Keunggulan</a
+            >
+            <a
+              href="#panduan-ukuran"
+              class="hover:text-burgundy transition py-1.5"
+              >Ukuran</a
+            >
+            <a href="#kanal-resmi" class="hover:text-burgundy transition py-1.5"
+              >TikTok & Shopee</a
+            >
+          </nav>
+
+          <!-- Right Actions: Channel Pills + Cart Button -->
+          <div class="flex items-center gap-2 sm:gap-2.5">
+            <a
+              id="nav-wa-btn"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Chat WhatsApp"
+              class="hidden lg:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-semibold bg-sand-200/80 hover:bg-mahogany text-mahogany hover:text-sand-100 border border-mahogany/15 transition"
+            >
+              <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+              <span>WA</span>
+            </a>
+            <a
+              id="nav-tiktok-btn"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Buka TikTok IYANKA"
+              class="hidden lg:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-semibold bg-sand-200/80 hover:bg-mahogany text-mahogany hover:text-sand-100 border border-mahogany/15 transition"
+            >
+              <i data-lucide="clapperboard" class="w-3.5 h-3.5"></i>
+              <span>TikTok</span>
+            </a>
+            <a
+              id="nav-shopee-btn"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Buka Shopee IYANKA"
+              class="hidden lg:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-semibold bg-sand-200/80 hover:bg-mahogany text-mahogany hover:text-sand-100 border border-mahogany/15 transition"
+            >
+              <i data-lucide="store" class="w-3.5 h-3.5"></i>
+              <span>Shopee</span>
+            </a>
+
+            <button
+              onclick="openCartModal()"
+              class="relative inline-flex items-center gap-2 bg-burgundy hover:bg-burgundy-hover text-white px-4 py-2.5 rounded-full shadow-sm transition-all duration-300"
+            >
+              <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+              <span
+                class="hidden sm:inline text-xs font-semibold tracking-wider uppercase"
+                >Keranjang</span
+              >
+              <span
+                id="header-cart-count"
+                class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-[11px] font-bold rounded-full bg-sand-100 text-burgundy"
+                >0</span
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Dropdown -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-sand-100 border-b border-sand-300 px-6 py-5 space-y-3"
+      >
+        <a
+          href="#galeri-warna"
+          onclick="closeMobileMenu()"
+          class="block py-2 text-sm font-semibold text-mahogany"
+          >Galeri & Pilihan Warna</a
+        >
+        <a
+          href="#keunggulan"
+          onclick="closeMobileMenu()"
+          class="block py-2 text-sm font-semibold text-mahogany"
+          >Keunggulan Desain</a
+        >
+        <a
+          href="#panduan-ukuran"
+          onclick="closeMobileMenu()"
+          class="block py-2 text-sm font-semibold text-mahogany"
+          >Panduan Ukuran</a
+        >
+        <a
+          href="#kanal-resmi"
+          onclick="closeMobileMenu()"
+          class="block py-2 text-sm font-semibold text-mahogany"
+          >Kanal WhatsApp, TikTok & Shopee</a
+        >
+        <div
+          class="pt-3 border-t border-sand-200 grid grid-cols-3 gap-2 text-center text-xs font-semibold"
+        >
+          <a
+            id="mob-wa-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="py-2.5 rounded-xl bg-mahogany text-sand-100"
+            >WhatsApp</a
+          >
+          <a
+            id="mob-tiktok-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="py-2.5 rounded-xl bg-sand-200 text-mahogany"
+            >TikTok</a
+          >
+          <a
+            id="mob-shopee-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="py-2.5 rounded-xl bg-burgundy text-white"
+            >Shopee</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO EDITORIAL SECTION -->
+    <section class="relative pt-10 pb-16 lg:pt-16 lg:pb-24 overflow-hidden">
+      <!-- Ambient Editorial Glows -->
+      <div
+        class="absolute -top-24 -right-24 w-[480px] h-[480px] rounded-full bg-burgundy/10 blur-3xl -z-10"
+      ></div>
+      <div
+        class="absolute bottom-0 -left-24 w-[420px] h-[420px] rounded-full bg-sand-300/45 blur-3xl -z-10"
+      ></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center"
+        >
+          <!-- Editorial Headline & Channel CTAs (7 cols) -->
+          <div
+            class="lg:col-span-7 space-y-6 text-center lg:text-left order-2 lg:order-1"
+          >
+            <div
+              class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-sand-200/90 border border-mahogany/15 text-mahogany text-xs font-semibold tracking-[0.18em] uppercase"
+            >
+              <span class="w-2 h-2 rounded-full bg-burgundy"></span>
+              <span>IYANKA • Revana Blouse</span>
+            </div>
+
+            <h1
+              class="font-serif text-5xl sm:text-6xl xl:text-[4.65rem] font-semibold text-mahogany leading-[1.05] tracking-tight"
+            >
+              Keanggunan
+              <span class="italic font-normal text-burgundy">Asimetris</span>
+              yang Memikat di Setiap Langkah.
+            </h1>
+
+            <p
+              class="text-mahogany-light text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0"
+            >
+              Revana Blouse memadukan potongan kerah lipat ikonik, empat kancing
+              emas bertekstur klasik, serta tali ikat pinggang belakang yang
+              membentuk siluet menawan. Hadir dalam warna
+              <strong>Mahogany</strong>, <strong>Burgundy</strong>,
+              <strong>Abu-abu</strong>, dan <strong>Sand</strong>.
+            </p>
+
+            <!-- Price & Promo Summary -->
+
+            <!-- Primary + Multi-Channel Quick Buttons -->
+            <div class="space-y-3.5 pt-2">
+              <div
+                class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5"
+              >
+                <a
+                  href="#galeri-warna"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-burgundy hover:bg-burgundy-hover text-white font-semibold px-8 py-4 rounded-full shadow-floating transition-all duration-300 transform hover:-translate-y-0.5"
+                >
+                  <span>Eksplorasi 4 Warna & Pesan</span>
+                  <i data-lucide="arrow-down-right" class="w-5 h-5"></i>
+                </a>
+              </div>
+
+              <!-- Direct TikTok & Shopee Strip -->
+              <div
+                class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-1 text-xs sm:text-sm"
+              >
+                <span class="text-mahogany-light font-medium"
+                  >Belanja juga di kanal resmi:</span
+                >
+                <a
+                  id="hero-tiktok-link"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/90 hover:bg-mahogany text-mahogany hover:text-sand-100 border border-sand-300 font-semibold shadow-2xs transition"
+                >
+                  <i
+                    data-lucide="clapperboard"
+                    class="w-4 h-4 text-burgundy"
+                  ></i>
+                  <span>TikTok Shop</span>
+                  <i
+                    data-lucide="external-link"
+                    class="w-3.5 h-3.5 opacity-70"
+                  ></i>
+                </a>
+                <a
+                  id="hero-shopee-link"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/90 hover:bg-burgundy text-mahogany hover:text-white border border-sand-300 font-semibold shadow-2xs transition"
+                >
+                  <i data-lucide="store" class="w-4 h-4 text-burgundy"></i>
+                  <span>Shopee Mall / Toko</span>
+                  <i
+                    data-lucide="external-link"
+                    class="w-3.5 h-3.5 opacity-70"
+                  ></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Editorial Lookbook Card (5 cols) -->
+          <div class="lg:col-span-5 order-1 lg:order-2">
+            <div class="relative max-w-md mx-auto">
+              <!-- Editorial Frame Accent -->
+              <div
+                class="absolute -inset-3 bg-sand-200/80 border border-mahogany/15 rounded-[2.25rem] rotate-2"
+              ></div>
+              <div
+                class="relative rounded-[1.85rem] overflow-hidden bg-sand-200 aspect-[3/4] shadow-editorial border border-white/70 group"
+              >
+                <img
+                  id="hero-main-photo"
+                  src="burgendy.jpeg"
+                  alt="IYANKA Revana Blouse Burgundy"
+                  onerror="applyFallbackImage(this, 'burgundy')"
+                  class="w-full h-full object-cover object-top photo-transition group-hover:scale-105"
+                />
+
+                <!-- Top Editorial Caption -->
+                <div
+                  class="absolute top-4 left-4 right-4 flex items-center justify-between gap-2"
+                >
+                  <span
+                    class="bg-sand-100/92 backdrop-blur-md text-mahogany text-xs font-semibold px-3.5 py-1.5 rounded-full border border-mahogany/10 shadow-2xs"
+                  >
+                    <span id="hero-active-color-text" class="text-burgundy"
+                      >Burgundy</span
+                    >
+                  </span>
+                  <span
+                    class="bg-mahogany/85 backdrop-blur-md text-gold-light text-[11px] font-medium px-3 py-1.5 rounded-full"
+                  >
+                    All Size Fit
+                  </span>
+                </div>
+
+                <!-- Bottom Quick Color Switcher -->
+                <div
+                  class="absolute bottom-4 left-4 right-4 bg-sand-100/95 backdrop-blur-md p-3.5 rounded-2xl border border-mahogany/10 shadow-lg flex items-center justify-between"
+                >
+                  <div>
+                    <p
+                      class="font-serif text-base font-semibold text-mahogany leading-none"
+                    >
+                      Ganti Nuansa
+                    </p>
+                    <p class="text-[11px] text-mahogany-light mt-1">
+                      Klik lingkaran warna
+                    </p>
+                  </div>
+                  <div class="flex items-center gap-2.5">
+                    <button
+                      onclick="selectColor('mahogany')"
+                      aria-label="Warna Mahogany"
+                      class="hero-dot w-7 h-7 rounded-full bg-[#4A2C2A] border-2 border-white shadow hover:scale-110 transition"
+                      data-color="mahogany"
+                    ></button>
+                    <button
+                      onclick="selectColor('burgundy')"
+                      aria-label="Warna Burgundy"
+                      class="hero-dot w-7 h-7 rounded-full bg-[#6D213C] border-2 border-white shadow ring-2 ring-mahogany scale-110 transition"
+                      data-color="burgundy"
+                    ></button>
+                    <button
+                      onclick="selectColor('abu')"
+                      aria-label="Warna Abu-abu"
+                      class="hero-dot w-7 h-7 rounded-full bg-[#9EA3A8] border-2 border-white shadow hover:scale-110 transition"
+                      data-color="abu"
+                    ></button>
+                    <button
+                      onclick="selectColor('sand')"
+                      aria-label="Warna Sand"
+                      class="hero-dot w-7 h-7 rounded-full bg-[#D8C5B4] border-2 border-white shadow hover:scale-110 transition"
+                      data-color="sand"
+                    ></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RUNNING MARQUEE BANNER -->
+    <div
+      class="bg-sand-200/80 border-y border-sand-300/70 py-3.5 overflow-hidden select-none"
+    >
+      <div
+        class="animate-editorial-marquee flex items-center gap-10 text-xs sm:text-sm font-medium tracking-[0.2em] uppercase text-mahogany"
+      >
+        <span>✦ Asymmetric Collar & Curved Hem</span>
+        <span>✦ 4 Sculpted Gold Buttons</span>
+        <span>✦ Adjustable Back Waist Tie</span>
+        <span>✦ Mahogany • Burgundy • Abu-abu • Sand</span>
+        <span>✦ Ready on WhatsApp, TikTok & Shopee</span>
+        <span>✦ Asymmetric Collar & Curved Hem</span>
+        <span>✦ 4 Sculpted Gold Buttons</span>
+        <span>✦ Adjustable Back Waist Tie</span>
+        <span>✦ Mahogany • Burgundy • Abu-abu • Sand</span>
+        <span>✦ Ready on WhatsApp, TikTok & Shopee</span>
+      </div>
+    </div>
+
+    <!-- INTERACTIVE GALLERY & PRODUCT CUSTOMIZER (#galeri-warna) -->
+    <section id="galeri-warna" class="py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16">
+          <span
+            class="text-xs font-bold uppercase tracking-[0.25em] text-burgundy"
+            >Interactive Studio</span
+          >
+          <h2
+            class="font-serif text-4xl sm:text-5xl font-semibold text-mahogany mt-2"
+          >
+            Galeri 4 Warna & Detail Belakang
+          </h2>
+          <p class="text-mahogany-light text-sm sm:text-base mt-3">
+            Pilih warna favoritmu atau intip potongan tali ikat pinggang di
+            bagian belakang sebelum memasukkan ke keranjang belanja.
+          </p>
+        </div>
+
+        <!-- Main Interactive Studio Box -->
+        <div
+          class="bg-white/85 backdrop-blur-md rounded-[2rem] border border-sand-300/80 shadow-editorial p-5 sm:p-8 lg:p-12"
+        >
+          <div
+            class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start"
+          >
+            <!-- Left: Main Gallery + 5 Thumbnails (6 cols) -->
+            <div class="lg:col-span-6 space-y-4">
+              <div
+                class="relative rounded-3xl overflow-hidden bg-sand-200 aspect-[3/4] border border-sand-300/60 shadow-inner"
+              >
+                <img
+                  id="studio-main-img"
+                  src="iyanka mahogany.jpeg"
+                  alt="Revana Blouse Preview"
+                  onerror="applyFallbackImage(this, 'mahogany')"
+                  class="w-full h-full object-cover object-top photo-transition"
+                />
+
+                <!-- Badge View -->
+                <div
+                  class="absolute top-4 left-4 bg-mahogany/85 backdrop-blur-md text-sand-100 text-xs font-medium px-4 py-1.5 rounded-full"
+                >
+                  <span id="studio-view-caption"
+                    >Tampak Depan • Deep Mahogany</span
+                  >
+                </div>
+
+                <!-- Quick Back Tie Button -->
+                <button
+                  onclick="selectColor('back')"
+                  class="absolute bottom-4 right-4 bg-sand-100/95 hover:bg-mahogany text-mahogany hover:text-sand-100 text-xs font-semibold px-4 py-2.5 rounded-full shadow-lg border border-mahogany/15 flex items-center gap-2 transition"
+                >
+                  <i
+                    data-lucide="sparkles"
+                    class="w-3.5 h-3.5 text-burgundy"
+                  ></i>
+                  <span>Lihat Tali Belakang</span>
+                </button>
+              </div>
+
+              <!-- 5 Thumbnails: Mahogany, Burgundy, Abu-abu, Sand, Back Tie -->
+              <div class="grid grid-cols-5 gap-2.5">
+                <button
+                  onclick="selectColor('mahogany')"
+                  id="thumb-btn-mahogany"
+                  class="gallery-thumb relative rounded-2xl overflow-hidden aspect-[3/4] border-2 border-mahogany ring-2 ring-mahogany/25 transition-all"
+                >
+                  <img
+                    src="iyanka mahogany.jpeg"
+                    onerror="applyFallbackImage(this, 'mahogany')"
+                    alt="Mahogany"
+                    class="w-full h-full object-cover object-top"
+                  />
+                  <span
+                    class="absolute inset-x-0 bottom-0 bg-mahogany/85 text-white text-[10px] py-1 text-center font-medium"
+                    >Mahogany</span
+                  >
+                </button>
+
+                <button
+                  onclick="selectColor('burgundy')"
+                  id="thumb-btn-burgundy"
+                  class="gallery-thumb relative rounded-2xl overflow-hidden aspect-[3/4] border-2 border-transparent opacity-75 hover:opacity-100 transition-all"
+                >
+                  <img
+                    src="burgendy.jpeg"
+                    onerror="applyFallbackImage(this, 'burgundy')"
+                    alt="Burgundy"
+                    class="w-full h-full object-cover object-top"
+                  />
+                  <span
+                    class="absolute inset-x-0 bottom-0 bg-burgundy/90 text-white text-[10px] py-1 text-center font-medium"
+                    >Burgundy</span
+                  >
+                </button>
+
+                <button
+                  onclick="selectColor('abu')"
+                  id="thumb-btn-abu"
+                  class="gallery-thumb relative rounded-2xl overflow-hidden aspect-[3/4] border-2 border-transparent opacity-75 hover:opacity-100 transition-all"
+                >
+                  <img
+                    src="abu abu.jpeg"
+                    onerror="applyFallbackImage(this, 'abu')"
+                    alt="Abu-abu"
+                    class="w-full h-full object-cover object-top"
+                  />
+                  <span
+                    class="absolute inset-x-0 bottom-0 bg-coolgrey-dark/90 text-white text-[10px] py-1 text-center font-medium"
+                    >Abu-abu</span
+                  >
+                </button>
+
+                <button
+                  onclick="selectColor('sand')"
+                  id="thumb-btn-sand"
+                  class="gallery-thumb relative rounded-2xl overflow-hidden aspect-[3/4] border-2 border-transparent opacity-75 hover:opacity-100 transition-all"
+                >
+                  <img
+                    src="sand.jpeg"
+                    onerror="applyFallbackImage(this, 'sand')"
+                    alt="Sand"
+                    class="w-full h-full object-cover object-top"
+                  />
+                  <span
+                    class="absolute inset-x-0 bottom-0 bg-mahogany/85 text-white text-[10px] py-1 text-center font-medium"
+                    >Sand</span
+                  >
+                </button>
+
+                <button
+                  onclick="selectColor('back')"
+                  id="thumb-btn-back"
+                  class="gallery-thumb relative rounded-2xl overflow-hidden aspect-[3/4] border-2 border-transparent opacity-75 hover:opacity-100 transition-all"
+                >
+                  <img
+                    src="WhatsApp Image 2026-12-10 at 16.27.47.jpeg"
+                    onerror="applyFallbackImage(this, 'back')"
+                    alt="Back Tie Detail"
+                    class="w-full h-full object-cover object-top"
+                  />
+                  <span
+                    class="absolute inset-x-0 bottom-0 bg-mahogany-dark/90 text-gold-light text-[10px] py-1 text-center font-medium"
+                    >Back Tie</span
+                  >
+                </button>
+              </div>
+            </div>
+
+            <!-- Right: Color Swatches, Bundle Calculator & Multi-Channel Checkout (6 cols) -->
+            <div class="lg:col-span-6 space-y-6">
+              <div>
+                <div class="flex items-center justify-between">
+                  <span
+                    class="text-xs font-bold uppercase tracking-[0.2em] text-burgundy"
+                    >IYANKA • REVANA BLOUSE</span
+                  >
+                  <span
+                    class="text-xs font-semibold text-emerald-800 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full"
+                    >Ready Stock</span
+                  >
+                </div>
+                <h3
+                  class="font-serif text-3xl sm:text-4xl font-semibold text-mahogany mt-1.5"
+                >
+                  Revana Blouse
+                </h3>
+                <div class="flex items-baseline gap-3 mt-3">
+                  <span class="font-serif text-3xl font-bold text-burgundy"
+                    >Rp 125.000</span
+                  >
+                  <span class="text-sm text-coolgrey-dark line-through"
+                    >Rp 200.000</span
+                  >
+                  <span
+                    class="text-xs font-semibold text-mahogany bg-sand-200 px-2.5 py-0.5 rounded-full"
+                    >All Size</span
+                  >
+                </div>
+              </div>
+
+              <!-- 4 Color Selector Cards -->
+              <div class="space-y-3 pt-3 border-t border-sand-200">
+                <div class="flex items-center justify-between text-sm">
+                  <span class="font-semibold text-mahogany"
+                    >Warna Terpilih:
+                    <strong id="active-order-color-label" class="text-burgundy"
+                      >Deep Mahogany</strong
+                    ></span
+                  >
+                  <button
+                    onclick="selectColor('back')"
+                    class="text-xs font-semibold text-mahogany-light hover:text-burgundy underline"
+                  >
+                    Cek Tali Belakang
+                  </button>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                  <button
+                    onclick="selectColor('mahogany')"
+                    data-swatch-btn="mahogany"
+                    class="color-swatch-card flex items-center gap-2.5 p-2.5 rounded-2xl border-2 border-mahogany bg-sand-100 text-left transition"
+                  >
+                    <span
+                      class="w-6 h-6 rounded-full bg-[#4A2C2A] border border-white shadow-2xs shrink-0"
+                    ></span>
+                    <div>
+                      <span class="block text-xs font-bold text-mahogany"
+                        >Mahogany</span
+                      >
+                      <span class="block text-[10px] text-mahogany-light"
+                        >Warm Rich</span
+                      >
+                    </div>
+                  </button>
+
+                  <button
+                    onclick="selectColor('burgundy')"
+                    data-swatch-btn="burgundy"
+                    class="color-swatch-card flex items-center gap-2.5 p-2.5 rounded-2xl border border-sand-300 bg-white hover:border-mahogany/40 text-left transition"
+                  >
+                    <span
+                      class="w-6 h-6 rounded-full bg-[#6D213C] border border-white shadow-2xs shrink-0"
+                    ></span>
+                    <div>
+                      <span class="block text-xs font-bold text-mahogany"
+                        >Burgundy</span
+                      >
+                      <span class="block text-[10px] text-mahogany-light"
+                        >Deep Wine</span
+                      >
+                    </div>
+                  </button>
+
+                  <button
+                    onclick="selectColor('abu')"
+                    data-swatch-btn="abu"
+                    class="color-swatch-card flex items-center gap-2.5 p-2.5 rounded-2xl border border-sand-300 bg-white hover:border-mahogany/40 text-left transition"
+                  >
+                    <span
+                      class="w-6 h-6 rounded-full bg-[#9EA3A8] border border-white shadow-2xs shrink-0"
+                    ></span>
+                    <div>
+                      <span class="block text-xs font-bold text-mahogany"
+                        >Abu-abu</span
+                      >
+                      <span class="block text-[10px] text-mahogany-light"
+                        >Cool Slate</span
+                      >
+                    </div>
+                  </button>
+
+                  <button
+                    onclick="selectColor('sand')"
+                    data-swatch-btn="sand"
+                    class="color-swatch-card flex items-center gap-2.5 p-2.5 rounded-2xl border border-sand-300 bg-white hover:border-mahogany/40 text-left transition"
+                  >
+                    <span
+                      class="w-6 h-6 rounded-full bg-[#D8C5B4] border border-white shadow-2xs shrink-0"
+                    ></span>
+                    <div>
+                      <span class="block text-xs font-bold text-mahogany"
+                        >Sand</span
+                      >
+                      <span class="block text-[10px] text-mahogany-light"
+                        >Soft Cream</span
+                      >
+                    </div>
+                  </button>
+                </div>
+
+                <p
+                  id="active-color-story"
+                  class="text-xs sm:text-sm text-mahogany-light bg-sand-100 p-3.5 rounded-2xl border border-sand-200 leading-relaxed"
+                >
+                  Nuansa cokelat mahoni yang hangat dan berkelas, mudah
+                  dipadukan dengan denim kasual maupun rok formal.
+                </p>
+              </div>
+
+              <!-- Live Bundle Calculator Box -->
+              <div
+                class="p-4 rounded-2xl bg-sand-100/90 border border-sand-300/70 space-y-2"
+              >
+                <div
+                  class="flex items-center justify-between text-xs font-semibold text-mahogany"
+                >
+                  <span class="flex items-center gap-1.5"
+                    ><i
+                      data-lucide="calculator"
+                      class="w-4 h-4 text-burgundy"
+                    ></i>
+                    Kalkulator Harga Item Ini</span
+                  >
+                  <span id="calc-bundle-badge" class="text-burgundy"
+                    >Normal</span
+                  >
+                </div>
+                <div class="flex items-center justify-between text-sm">
+                  <span class="text-mahogany-light"
+                    >Estimasi (<span id="calc-qty-label">1</span> pcs):</span
+                  >
+                  <div class="text-right">
+                    <span
+                      id="calc-final-price"
+                      class="font-serif text-xl font-bold text-mahogany"
+                      >Rp 189.000</span
+                    >
+                    <span
+                      id="calc-saved-text"
+                      class="hidden block text-[11px] font-semibold text-emerald-700"
+                    ></span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Quantity Stepper & Cart Actions -->
+              <div class="space-y-3">
+                <div class="flex flex-col sm:flex-row gap-3">
+                  <div
+                    class="flex items-center justify-between sm:justify-center bg-sand-100 border border-sand-300 rounded-full px-4 py-3 sm:w-36"
+                  >
+                    <button
+                      onclick="adjustItemQty(-1)"
+                      aria-label="Kurangi jumlah"
+                      class="w-7 h-7 rounded-full flex items-center justify-center text-mahogany hover:bg-sand-200 transition"
+                    >
+                      <i data-lucide="minus" class="w-4 h-4"></i>
+                    </button>
+                    <span
+                      id="item-qty-display"
+                      class="font-bold text-mahogany text-base px-3 select-none"
+                      >1</span
+                    >
+                    <button
+                      onclick="adjustItemQty(1)"
+                      aria-label="Tambah jumlah"
+                      class="w-7 h-7 rounded-full flex items-center justify-center text-mahogany hover:bg-sand-200 transition"
+                    >
+                      <i data-lucide="plus" class="w-4 h-4"></i>
+                    </button>
+                  </div>
+
+                  <button
+                    onclick="addSelectedColorToCart()"
+                    class="flex-1 bg-burgundy hover:bg-burgundy-hover text-white font-semibold py-4 px-6 rounded-full shadow-floating flex items-center justify-center gap-2.5 transition"
+                  >
+                    <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                    <span>Masukkan ke Keranjang</span>
+                  </button>
+                </div>
+
+                <!-- Direct Multi-Channel Buy Buttons -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-1"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESIGN HIGHLIGHTS (#keunggulan) -->
+    <section
+      id="keunggulan"
+      class="py-16 lg:py-24 bg-sand-200/55 border-y border-sand-300/70"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <span
+            class="text-xs font-bold uppercase tracking-[0.25em] text-burgundy"
+            >Craftsmanship</span
+          >
+          <h2
+            class="font-serif text-4xl sm:text-5xl font-semibold text-mahogany mt-2"
+          >
+            Detail yang Membuatnya Istimewa
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            class="bg-sand-100 rounded-3xl p-6 border border-sand-300/70 shadow-card"
+          >
+            <div
+              class="w-11 h-11 rounded-2xl bg-burgundy/10 text-burgundy flex items-center justify-center mb-4"
+            >
+              <i data-lucide="scissors" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-mahogany">
+              Potongan Asimetris
+            </h3>
+            <p class="text-sm text-mahogany-light mt-2 leading-relaxed">
+              Kerah lipat diagonal dan ujung bawah melengkung menciptakan
+              proporsi tubuh yang lebih proporsional.
+            </p>
+          </div>
+
+          <div
+            class="bg-sand-100 rounded-3xl p-6 border border-sand-300/70 shadow-card"
+          >
+            <div
+              class="w-11 h-11 rounded-2xl bg-gold/20 text-gold-dark flex items-center justify-center mb-4"
+            >
+              <i data-lucide="gem" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-mahogany">
+              4 Kancing Emas
+            </h3>
+            <p class="text-sm text-mahogany-light mt-2 leading-relaxed">
+              Aksen kancing emas bermotif detail yang memberi kesan mewah nan
+              bersahaja di bagian depan.
+            </p>
+          </div>
+
+          <div
+            class="bg-sand-100 rounded-3xl p-6 border border-sand-300/70 shadow-card"
+          >
+            <div
+              class="w-11 h-11 rounded-2xl bg-mahogany/10 text-mahogany flex items-center justify-center mb-4"
+            >
+              <i data-lucide="ribbon" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-mahogany">
+              Tali Ikat Belakang
+            </h3>
+            <p class="text-sm text-mahogany-light mt-2 leading-relaxed">
+              Tali pinggang di punggung dapat disesuaikan agar blus jatuh pas
+              mengikuti bentuk badan.
+            </p>
+          </div>
+
+          <div
+            class="bg-sand-100 rounded-3xl p-6 border border-sand-300/70 shadow-card"
+          >
+            <div
+              class="w-11 h-11 rounded-2xl bg-coolgrey/25 text-mahogany flex items-center justify-center mb-4"
+            >
+              <i data-lucide="sparkles" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-mahogany">
+              Nyaman Seharian
+            </h3>
+            <p class="text-sm text-mahogany-light mt-2 leading-relaxed">
+              Bahan katun adem dengan lengan puff lembut yang cocok untuk hijab
+              maupun gaya non-hijab.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIZE GUIDE (#panduan-ukuran) -->
+    <section id="panduan-ukuran" class="py-16 lg:py-24">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="bg-white/85 rounded-[2rem] p-6 sm:p-10 border border-sand-300/80 shadow-card"
+        >
+          <div
+            class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6"
+          >
+            <div>
+              <span
+                class="text-xs font-bold uppercase tracking-[0.22em] text-burgundy"
+                >Size Chart</span
+              >
+              <h2
+                class="font-serif text-3xl sm:text-4xl font-semibold text-mahogany mt-1"
+              >
+                Panduan Ukuran (All Size Fit L/XL)
+              </h2>
+            </div>
+            <span
+              class="inline-flex items-center gap-1.5 text-xs font-semibold bg-sand-200 text-mahogany px-4 py-2 rounded-full self-start sm:self-auto"
+            >
+              <i data-lucide="ruler" class="w-4 h-4 text-burgundy"></i>
+              Toleransi 1–2 cm
+            </span>
+          </div>
+
+          <div class="overflow-x-auto rounded-2xl border border-sand-200">
+            <table class="w-full text-left text-sm">
+              <thead class="bg-sand-200/80 text-mahogany font-semibold">
+                <tr>
+                  <th class="py-3.5 px-5">Parameter</th>
+                  <th class="py-3.5 px-5">Ukuran</th>
+                  <th class="py-3.5 px-5">Catatan Fit</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-sand-200 text-mahogany-light">
+                <tr>
+                  <td class="py-3.5 px-5 font-medium text-mahogany">
+                    Lingkar Dada (LD)
+                  </td>
+                  <td class="py-3.5 px-5 font-bold text-burgundy">85-88 cm</td>
+                  <td class="py-3.5 px-5">Nyaman & tidak mengetat</td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 px-5 font-medium text-mahogany">
+                    Panjang Baju
+                  </td>
+                  <td class="py-3.5 px-5 font-bold text-burgundy">46-50 cm</td>
+                  <td class="py-3.5 px-5">
+                    Ideal untuk rok plisket & high-waist jeans
+                  </td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 px-5 font-medium text-mahogany">
+                    Panjang Lengan
+                  </td>
+                  <td class="py-3.5 px-5 font-bold text-burgundy">57 cm</td>
+                  <td class="py-3.5 px-5">
+                    Lengan panjang dengan aksen puff bahu
+                  </td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 px-5 font-medium text-mahogany">
+                    Lingkar Ketiak
+                  </td>
+                  <td class="py-3.5 px-5 font-bold text-burgundy">48 cm</td>
+                  <td class="py-3.5 px-5">
+                    Bebas gerak & dilengkapi tali belakang
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BELANJA DI PLATFORM RESMI (WA, SHOPEE, TIKTOK) ==================== -->
+    <section id="official-stores" class="py-14 sm:py-20 bg-cream">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span
+          class="text-xs uppercase tracking-[0.25em] text-gold font-semibold"
+          >Official Channels</span
+        >
+        <h2
+          class="font-editorial text-3xl sm:text-5xl font-medium text-espresso mt-2"
+        >
+          Belanja di Platform Resmi IYANKA
+        </h2>
+        <p class="text-sm text-charcoal/80 max-w-xl mx-auto mt-2 mb-10">
+          Pilih kanal belanja favorit Anda untuk menikmati voucher gratis
+          ongkir, live review, atau konsultasi langsung dengan tim kami.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <!-- WhatsApp Card -->
+          <a
+            id="cardLinkWa"
+            href="https://wa.me/6281234567890?text=Halo%20IYANKA%2C%20saya%20tertarik%20dengan%20Revana%20Blouse"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group p-6 rounded-3xl bg-white border border-espresso/10 hover:border-[#25D366] shadow-card hover:shadow-soft transition-all text-left flex flex-col justify-between space-y-6"
+          >
+            <div class="flex items-center justify-between">
+              <div
+                class="w-12 h-12 rounded-2xl bg-[#25D366]/15 text-[#1E8E5A] flex items-center justify-center"
+              >
+                <i data-lucide="message-circle" class="w-6 h-6"></i>
+              </div>
+              <i
+                data-lucide="arrow-up-right"
+                class="w-5 h-5 text-charcoal/40 group-hover:text-espresso group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
+              ></i>
+            </div>
+            <div>
+              <h3 class="font-editorial text-2xl font-semibold text-espresso">
+                WhatsApp Admin
+              </h3>
+              <p class="text-xs text-charcoal/75 mt-1">
+                Fast response, tanya stok warna, &amp; pengiriman instan.
+              </p>
+            </div>
+          </a>
+
+          <!-- Shopee Card -->
+          <a
+            id="cardLinkShopee"
+            href="https://shopee.co.id"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-store-link="shopee"
+            class="group p-6 rounded-3xl bg-white border border-espresso/10 hover:border-[#EE4D2D] shadow-card hover:shadow-soft transition-all text-left flex flex-col justify-between space-y-6"
+          >
+            <div class="flex items-center justify-between">
+              <div
+                class="w-12 h-12 rounded-2xl bg-[#EE4D2D]/15 text-[#EE4D2D] flex items-center justify-center"
+              >
+                <i data-lucide="shopping-bag" class="w-6 h-6"></i>
+              </div>
+              <i
+                data-lucide="arrow-up-right"
+                class="w-5 h-5 text-charcoal/40 group-hover:text-espresso group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
+              ></i>
+            </div>
+            <div>
+              <h3 class="font-editorial text-2xl font-semibold text-espresso">
+                Shopee Official
+              </h3>
+              <p class="text-xs text-charcoal/75 mt-1">
+                Klaim voucher gratis ongkir, cashback koin &amp; SPayLater.
+              </p>
+            </div>
+          </a>
+
+          <!-- TikTok Shop Card -->
+          <a
+            id="cardLinkTiktok"
+            href="https://www.tiktok.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-store-link="tiktok"
+            class="group p-6 rounded-3xl bg-white border border-espresso/10 hover:border-espresso shadow-card hover:shadow-soft transition-all text-left flex flex-col justify-between space-y-6"
+          >
+            <div class="flex items-center justify-between">
+              <div
+                class="w-12 h-12 rounded-2xl bg-espresso/10 text-espresso flex items-center justify-center"
+              >
+                <i data-lucide="music-2" class="w-6 h-6"></i>
+              </div>
+              <i
+                data-lucide="arrow-up-right"
+                class="w-5 h-5 text-charcoal/40 group-hover:text-espresso group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
+              ></i>
+            </div>
+            <div>
+              <h3 class="font-editorial text-2xl font-semibold text-espresso">
+                TikTok Shop
+              </h3>
+              <p class="text-xs text-charcoal/75 mt-1">
+                Lihat video try-on real pict &amp; promo eksklusif saat Live.
+              </p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- ==================== FOOTER ==================== -->
+    <footer
+      class="bg-mahogany text-white pt-12 pb-24 md:pb-12 border-t border-white/10"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="flex flex-col md:flex-row items-center justify-between gap-6 border-b border-white/10 pb-8"
+        >
+          <div class="text-center md:text-left">
+            <span
+              class="font-editorial text-3xl font-semibold tracking-[0.22em]"
+              >IYANKA</span
+            >
+            <p class="text-xs text-cream/65 mt-1">
+              Modest &amp; Contemporary Women's Wear — Crafted with Grace.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-3"></div>
+        </div>
+
+        <div
+          class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream/55"
+        >
+          <p>&copy; 2026 IYANKA Official. All Rights Reserved.</p>
+          <p>Koleksi: Revana Blouse — Abu-abu, Sand, Burgundy, Mahogany</p>
+        </div>
+      </div>
+    </footer>
+    <!-- CART MODAL / SLIDE-OVER DRAWER -->
+    <div
+      id="cart-backdrop"
+      onclick="closeCartModal()"
+      class="fixed inset-0 bg-mahogany-dark/65 backdrop-blur-xs z-50 hidden opacity-0 transition-opacity duration-300"
+    ></div>
+
+    <aside
+      id="cart-panel"
+      aria-label="Keranjang Belanja"
+      class="fixed top-0 right-0 h-full w-full max-w-md bg-sand-100 z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col"
+    >
+      <!-- Header -->
+      <div
+        class="px-6 py-5 bg-sand-200/80 border-b border-sand-300 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-2.5">
+          <i data-lucide="shopping-bag" class="w-5 h-5 text-burgundy"></i>
+          <h3 class="font-serif text-2xl font-semibold text-mahogany">
+            Keranjang IYANKA
+          </h3>
+        </div>
+        <button
+          onclick="closeCartModal()"
+          aria-label="Tutup Keranjang"
+          class="p-2 rounded-full hover:bg-sand-300/70 text-mahogany transition"
+        >
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Body -->
+      <div class="flex-1 overflow-y-auto p-6 space-y-5">
+        <div id="cart-items-list" class="space-y-3"></div>
+
+        <!-- Buyer Form -->
+        <div class="space-y-3 pt-4 border-t border-sand-300">
+          <h4 class="font-serif text-lg font-semibold text-mahogany">
+            Informasi Pengiriman
+          </h4>
+          <div>
+            <label
+              for="buyer-name"
+              class="block text-xs font-semibold text-mahogany mb-1"
+              >Nama Penerima *</label
+            >
+            <input
+              type="text"
+              id="buyer-name"
+              placeholder="Nama lengkap kamu"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-sand-300 text-sm text-mahogany focus:outline-none focus:border-burgundy"
+            />
+          </div>
+          <div>
+            <label
+              for="buyer-address"
+              class="block text-xs font-semibold text-mahogany mb-1"
+              >Alamat Lengkap *</label
+            >
+            <textarea
+              id="buyer-address"
+              rows="2"
+              placeholder="Jalan, nomor rumah, kecamatan, kota/kabupaten"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-sand-300 text-sm text-mahogany focus:outline-none focus:border-burgundy"
+            ></textarea>
+          </div>
+          <div>
+            <label
+              for="buyer-note"
+              class="block text-xs font-semibold text-mahogany mb-1"
+              >Catatan Tambahan</label
+            >
+            <input
+              type="text"
+              id="buyer-note"
+              placeholder="Contoh: Kirim sore / bungkus rapi"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-sand-300 text-sm text-mahogany focus:outline-none focus:border-burgundy"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Totals & Multi-Channel Checkout -->
+      <div class="p-6 bg-white border-t border-sand-300 space-y-4">
+        <div class="space-y-1.5 text-sm">
+          <div class="flex justify-between text-mahogany-light">
+            <span>Subtotal (<span id="cart-total-pcs">0</span> pcs)</span>
+            <span id="cart-subtotal-val">Rp 0</span>
+          </div>
+          <div
+            id="cart-discount-row"
+            class="hidden flex justify-between text-emerald-700 font-medium"
+          >
+            <span>Potongan Bundel</span>
+            <span id="cart-discount-val">- Rp 0</span>
+          </div>
+          <div
+            class="flex justify-between items-baseline pt-2 border-t border-sand-200"
+          >
+            <span class="font-semibold text-mahogany">Total</span>
+            <span
+              id="cart-grand-val"
+              class="font-serif text-2xl font-bold text-burgundy"
+              >Rp 0</span
+            >
+          </div>
+        </div>
+
+        <button
+          onclick="checkoutCartWhatsApp()"
+          class="w-full bg-burgundy hover:bg-burgundy-hover text-white font-semibold py-3.5 px-5 rounded-full shadow-floating flex items-center justify-center gap-2 transition"
+        >
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>Checkout via WhatsApp</span>
+        </button>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <a
+            id="drawer-tiktok-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="py-2.5 px-3 rounded-full bg-sand-100 hover:bg-sand-200 border border-sand-300 text-mahogany text-xs font-semibold flex items-center justify-center gap-1.5 transition"
+          >
+            <i data-lucide="clapperboard" class="w-3.5 h-3.5 text-burgundy"></i>
+            <span>TikTok Shop</span>
+          </a>
+          <a
+            id="drawer-shopee-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="py-2.5 px-3 rounded-full bg-sand-100 hover:bg-sand-200 border border-sand-300 text-mahogany text-xs font-semibold flex items-center justify-center gap-1.5 transition"
+          >
+            <i data-lucide="store" class="w-3.5 h-3.5 text-burgundy"></i>
+            <span>Shopee Store</span>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Toast Container -->
+    <div
+      id="toast-area"
+      class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none flex flex-col items-center gap-2"
+    ></div>
+
+    <script>
+      // =========================================================================
+      // KONFIGURASI LINK KANAL RESMI (Silakan sesuaikan URL WhatsApp, TikTok & Shopee)
+      // =========================================================================
+      const STORE_CHANNELS = {
+        whatsappNumber: "6288980957059", // Ganti dengan nomor WhatsApp admin IYANKA (format: 628xxxx)
+        tiktokUrl: "https://www.tiktok.com/@iyanka.id?_r=1&_t=ZS-9C5DrYiwbfF", // Ganti dengan link profil/toko TikTok IYANKA
+        shopeeUrl: "https://id.shp.ee/U6KJVpts", // Ganti dengan link toko Shopee IYANKA
+      };
+
+      const UNIT_PRICE = 125000;
+      const BUNDLE_SAVING_PER_PAIR = 28000; // 2 pcs hemat Rp 28.000 (Rp 222.000)
+
+      const COLOR_CATALOG = {
+        mahogany: {
+          id: "mahogany",
+          label: "Deep Mahogany",
+          shortLabel: "Mahogany",
+          hex: "#4A2C2A",
+          image: "iyanka mahogany.jpeg",
+          caption: "Tampak Depan • Deep Mahogany",
+          story:
+            "Nuansa cokelat mahoni yang hangat dan berkelas, mudah dipadukan dengan denim kasual maupun rok formal.",
+        },
+        burgundy: {
+          id: "burgundy",
+          label: "Rich Burgundy",
+          shortLabel: "Burgundy",
+          hex: "#6D213C",
+          image: "burgendy.jpeg",
+          caption: "Tampak Depan • Rich Burgundy",
+          story:
+            "Warna merah anggur yang elegan dan mencuri perhatian, ideal untuk tampilan semi-formal maupun acara spesial.",
+        },
+        abu: {
+          id: "abu",
+          label: "Soft Cool Grey",
+          shortLabel: "Abu-abu",
+          hex: "#9EA3A8",
+          image: "abu abu.jpeg",
+          caption: "Tampak Depan • Soft Cool Grey",
+          story:
+            "Abu-abu lembut bergaya minimalis modern yang tampak bersih dan menawan berpadu kancing emas.",
+        },
+        sand: {
+          id: "sand",
+          label: "Warm Sand",
+          shortLabel: "Sand",
+          hex: "#D8C5B4",
+          image: "sand.jpeg",
+          caption: "Tampak Depan • Warm Sand",
+          story:
+            "Warna pasir hangat yang lembut dan feminin untuk gaya santai maupun rapi sehari-hari.",
+        },
+        back: {
+          id: "back",
+          label: "Detail Tali Belakang",
+          shortLabel: "Mahogany (Back Tie)",
+          hex: "#4A2C2A",
+          image: "WhatsApp Image 2026-12-10 at 16.27.47.jpeg",
+          caption: "Tampak Belakang • Adjustable Waist Tie",
+          story:
+            "Dilengkapi tali ikat di bagian punggung sehingga kelonggaran pinggang dapat disesuaikan secara leluasa.",
+        },
+      };
+
+      // Fallback image if preview environment doesn't serve local file paths
+      function applyFallbackImage(img, key) {
+        const palette = {
+          mahogany: { bg: "4A2C2A", fg: "F7F3EE", text: "IYANKA+Mahogany" },
+          burgundy: { bg: "6D213C", fg: "F7F3EE", text: "IYANKA+Burgundy" },
+          abu: { bg: "9EA3A8", fg: "3E2723", text: "IYANKA+Abu-abu" },
+          sand: { bg: "E8DDD0", fg: "3E2723", text: "IYANKA+Sand" },
+          back: { bg: "3E2723", fg: "E3C78C", text: "Detail+Tali+Belakang" },
+        };
+        const p = palette[key] || palette.mahogany;
+        img.onerror = null;
+        img.src = `https://placehold.co/600x800/${p.bg}/${p.fg}?text=${p.text}`;
+      }
+
+      // State
+      let activeGalleryKey = "mahogany";
+      let activeOrderColorKey = "mahogany";
+      let selectedQty = 1;
+      let cartItems = [];
+
+      function formatIDR(num) {
+        return "Rp " + Number(num || 0).toLocaleString("id-ID");
+      }
+
+      function buildWhatsAppUrl(text) {
+        return `https://wa.me/${STORE_CHANNELS.whatsappNumber}?text=${encodeURIComponent(text)}`;
+      }
+
+      function bindChannelLinks() {
+        const defaultWaMsg =
+          "Halo Admin *IYANKA*, saya ingin bertanya / memesan *Revana Blouse*.";
+        const waHref = buildWhatsAppUrl(defaultWaMsg);
+
+        const waIds = [
+          "top-wa-link",
+          "nav-wa-btn",
+          "mob-wa-link",
+          "hub-wa-link",
+          "foot-wa-link",
+        ];
+        waIds.forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.href = waHref;
+        });
+
+        const tiktokIds = [
+          "top-tiktok-link",
+          "nav-tiktok-btn",
+          "mob-tiktok-link",
+          "hero-tiktok-link",
+          "card-tiktok-link",
+          "hub-tiktok-link",
+          "foot-tiktok-link",
+          "drawer-tiktok-link",
+        ];
+        tiktokIds.forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.href = STORE_CHANNELS.tiktokUrl;
+        });
+
+        const shopeeIds = [
+          "top-shopee-link",
+          "nav-shopee-btn",
+          "mob-shopee-link",
+          "hero-shopee-link",
+          "card-shopee-link",
+          "hub-shopee-link",
+          "foot-shopee-link",
+          "drawer-shopee-link",
+        ];
+        shopeeIds.forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.href = STORE_CHANNELS.shopeeUrl;
+        });
+      }
+
+      function showToast(msg) {
+        const area = document.getElementById("toast-area");
+        const node = document.createElement("div");
+        node.className =
+          "toast-pop bg-mahogany text-sand-100 text-xs sm:text-sm font-medium px-5 py-3 rounded-full shadow-editorial border border-gold/30 flex items-center gap-2";
+        node.innerHTML = `<span class="w-2 h-2 rounded-full bg-gold-light"></span><span>${msg}</span>`;
+        area.appendChild(node);
+        setTimeout(() => {
+          node.style.opacity = "0";
+          node.style.transition = "opacity 0.25s ease";
+          setTimeout(() => node.remove(), 250);
+        }, 2500);
+      }
+
+      // Mobile menu controls
+      document
+        .getElementById("mobile-menu-toggle")
+        .addEventListener("click", () => {
+          document.getElementById("mobile-menu").classList.toggle("hidden");
+        });
+      function closeMobileMenu() {
+        document.getElementById("mobile-menu").classList.add("hidden");
+      }
+
+      // Switch active color / back tie view
+      function selectColor(key) {
+        const item = COLOR_CATALOG[key];
+        if (!item) return;
+
+        activeGalleryKey = key;
+        if (key !== "back") {
+          activeOrderColorKey = key;
+        }
+
+        // Update Studio Main Image
+        const studioImg = document.getElementById("studio-main-img");
+        studioImg.style.opacity = "0.45";
+        setTimeout(() => {
+          studioImg.src = item.image;
+          studioImg.onerror = () => applyFallbackImage(studioImg, key);
+          studioImg.style.opacity = "1";
+        }, 130);
+
+        document.getElementById("studio-view-caption").textContent =
+          item.caption;
+        document.getElementById("active-color-story").textContent = item.story;
+
+        const orderItem = COLOR_CATALOG[activeOrderColorKey];
+        document.getElementById("active-order-color-label").textContent =
+          orderItem.label;
+
+        // Sync Hero Photo & Dots if one of the 4 colors is picked
+        if (key !== "back") {
+          const heroImg = document.getElementById("hero-main-photo");
+          heroImg.src = item.image;
+          heroImg.onerror = () => applyFallbackImage(heroImg, key);
+          document.getElementById("hero-active-color-text").textContent =
+            item.shortLabel;
+
+          document.querySelectorAll(".hero-dot").forEach((dot) => {
+            if (dot.dataset.color === key) {
+              dot.classList.add("ring-2", "ring-mahogany", "scale-110");
+            } else {
+              dot.classList.remove("ring-2", "ring-mahogany", "scale-110");
+            }
+          });
+        }
+
+        // Update Thumbnails
+        document.querySelectorAll(".gallery-thumb").forEach((btn) => {
+          btn.classList.remove(
+            "border-mahogany",
+            "ring-2",
+            "ring-mahogany/25",
+            "opacity-100",
+          );
+          btn.classList.add("border-transparent", "opacity-75");
+        });
+        const activeThumb = document.getElementById(`thumb-btn-${key}`);
+        if (activeThumb) {
+          activeThumb.classList.remove("border-transparent", "opacity-75");
+          activeThumb.classList.add(
+            "border-mahogany",
+            "ring-2",
+            "ring-mahogany/25",
+            "opacity-100",
+          );
+        }
+
+        // Update Color Swatch Cards
+        document.querySelectorAll(".color-swatch-card").forEach((card) => {
+          if (card.dataset.swatchBtn === activeOrderColorKey) {
+            card.classList.remove("border", "border-sand-300", "bg-white");
+            card.classList.add("border-2", "border-mahogany", "bg-sand-100");
+          } else {
+            card.classList.remove("border-2", "border-mahogany", "bg-sand-100");
+            card.classList.add("border", "border-sand-300", "bg-white");
+          }
+        });
+      }
+
+      // Update item quantity & live bundle calculator
+      function adjustItemQty(delta) {
+        selectedQty = Math.max(1, Math.min(20, selectedQty + delta));
+        updateCalculatorUI();
+      }
+
+      function updateCalculatorUI() {
+        document.getElementById("item-qty-display").textContent = selectedQty;
+        document.getElementById("calc-qty-label").textContent = selectedQty;
+
+        const rawTotal = selectedQty * UNIT_PRICE;
+        const pairs = Math.floor(selectedQty / 2);
+        const saved = pairs * BUNDLE_SAVING_PER_PAIR;
+        const finalPrice = rawTotal - saved;
+
+        document.getElementById("calc-final-price").textContent =
+          formatIDR(finalPrice);
+
+        const badge = document.getElementById("calc-bundle-badge");
+        const savedEl = document.getElementById("calc-saved-text");
+
+        if (saved > 0) {
+          badge.textContent = `Bundel Aktif (${pairs}x)`;
+          savedEl.textContent = `Hemat ${formatIDR(saved)} dari harga normal ${formatIDR(rawTotal)}`;
+          savedEl.classList.remove("hidden");
+        } else {
+          badge.textContent = "Beli 2+ Hemat 28rb";
+          savedEl.classList.add("hidden");
+        }
+      }
+
+      // Add selected color to cart
+      function addSelectedColorToCart() {
+        const colorObj = COLOR_CATALOG[activeOrderColorKey];
+        const foundIdx = cartItems.findIndex((c) => c.id === colorObj.id);
+
+        if (foundIdx > -1) {
+          cartItems[foundIdx].qty += selectedQty;
+        } else {
+          cartItems.push({
+            id: colorObj.id,
+            title: `Revana Blouse — ${colorObj.shortLabel}`,
+            colorLabel: colorObj.label,
+            image: colorObj.image,
+            price: UNIT_PRICE,
+            qty: selectedQty,
+          });
+        }
+
+        const addedQty = selectedQty;
+        selectedQty = 1;
+        updateCalculatorUI();
+        renderCartUI();
+        showToast(
+          `${addedQty} pcs Revana Blouse (${colorObj.shortLabel}) masuk keranjang`,
+        );
+        openCartModal();
+      }
+
+      function instantWhatsAppSelected() {
+        const colorObj = COLOR_CATALOG[activeOrderColorKey];
+        const rawTotal = selectedQty * UNIT_PRICE;
+        const saved = Math.floor(selectedQty / 2) * BUNDLE_SAVING_PER_PAIR;
+        const total = rawTotal - saved;
+
+        const text =
+          `Halo Admin *IYANKA*, saya ingin order langsung:\n` +
+          `• Produk: *Revana Blouse*\n` +
+          `• Warna: *${colorObj.label}*\n` +
+          `• Ukuran: All Size\n` +
+          `• Jumlah: *${selectedQty} pcs*\n` +
+          `• Estimasi Total: *${formatIDR(total)}* (belum termasuk ongkir)\n\n` +
+          `Mohon info ketersediaan & ongkirnya ya Kak.`;
+
+        window.open(buildWhatsAppUrl(text), "_blank", "noopener,noreferrer");
+      }
+
+      function quickOrderWhatsApp() {
+        const text =
+          "Halo Admin *IYANKA*, saya tertarik dengan *Revana Blouse* (Mahogany / Burgundy / Abu-abu / Sand). Boleh info stok dan detailnya?";
+        window.open(buildWhatsAppUrl(text), "_blank", "noopener,noreferrer");
+      }
+
+      // Cart controls
+      function changeCartQty(idx, delta) {
+        if (!cartItems[idx]) return;
+        cartItems[idx].qty += delta;
+        if (cartItems[idx].qty <= 0) {
+          cartItems.splice(idx, 1);
+        }
+        renderCartUI();
+      }
+
+      function deleteCartItem(idx) {
+        cartItems.splice(idx, 1);
+        renderCartUI();
+      }
+
+      function renderCartUI() {
+        const listEl = document.getElementById("cart-items-list");
+        const headerCount = document.getElementById("header-cart-count");
+        const totalPcsEl = document.getElementById("cart-total-pcs");
+        const subtotalEl = document.getElementById("cart-subtotal-val");
+        const discountRow = document.getElementById("cart-discount-row");
+        const discountEl = document.getElementById("cart-discount-val");
+        const grandEl = document.getElementById("cart-grand-val");
+
+        const totalPcs = cartItems.reduce((acc, item) => acc + item.qty, 0);
+        const subtotal = totalPcs * UNIT_PRICE;
+        const discount = Math.floor(totalPcs / 2) * BUNDLE_SAVING_PER_PAIR;
+        const grandTotal = subtotal - discount;
+
+        headerCount.textContent = totalPcs;
+        totalPcsEl.textContent = totalPcs;
+        subtotalEl.textContent = formatIDR(subtotal);
+        grandEl.textContent = formatIDR(grandTotal);
+
+        if (discount > 0) {
+          discountRow.classList.remove("hidden");
+          discountEl.textContent = `- ${formatIDR(discount)}`;
+        } else {
+          discountRow.classList.add("hidden");
+        }
+
+        if (cartItems.length === 0) {
+          listEl.innerHTML = `
+                    <div class="text-center py-9 px-4 rounded-2xl bg-white border border-sand-200 space-y-2">
+                        <p class="font-serif text-xl font-semibold text-mahogany">Keranjang Kosong</p>
+                        <p class="text-xs text-mahogany-light">Pilih warna Revana Blouse lalu klik Masukkan ke Keranjang.</p>
+                    </div>
+                `;
+          return;
+        }
+
+        listEl.innerHTML = cartItems
+          .map(
+            (item, idx) => `
+                <div class="flex items-center gap-3.5 bg-white p-3.5 rounded-2xl border border-sand-200">
+                    <img src="${item.image}" onerror="applyFallbackImage(this, '${item.id}')" alt="${item.title}" class="w-16 h-20 rounded-xl object-cover object-top bg-sand-200 shrink-0">
+                    <div class="flex-1 min-w-0">
+                        <h5 class="font-serif text-base font-semibold text-mahogany truncate">${item.title}</h5>
+                        <p class="text-xs text-mahogany-light">All Size • ${formatIDR(item.price)}</p>
+                        <div class="flex items-center justify-between mt-2">
+                            <div class="inline-flex items-center bg-sand-100 border border-sand-300 rounded-full px-2 py-0.5">
+                                <button onclick="changeCartQty(${idx}, -1)" class="p-1 text-mahogany hover:text-burgundy"><i data-lucide="minus" class="w-3 h-3"></i></button>
+                                <span class="px-2.5 text-xs font-bold text-mahogany">${item.qty}</span>
+                                <button onclick="changeCartQty(${idx}, 1)" class="p-1 text-mahogany hover:text-burgundy"><i data-lucide="plus" class="w-3 h-3"></i></button>
+                            </div>
+                            <button onclick="deleteCartItem(${idx})" class="text-xs text-coolgrey-dark hover:text-burgundy">Hapus</button>
+                        </div>
+                    </div>
+                </div>
+            `,
+          )
+          .join("");
+
+        lucide.createIcons();
+      }
+
+      function openCartModal() {
+        const backdrop = document.getElementById("cart-backdrop");
+        const panel = document.getElementById("cart-panel");
+        backdrop.classList.remove("hidden");
+        requestAnimationFrame(() => {
+          backdrop.classList.remove("opacity-0");
+          panel.classList.remove("translate-x-full");
+        });
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeCartModal() {
+        const backdrop = document.getElementById("cart-backdrop");
+        const panel = document.getElementById("cart-panel");
+        backdrop.classList.add("opacity-0");
+        panel.classList.add("translate-x-full");
+        setTimeout(() => {
+          backdrop.classList.add("hidden");
+          document.body.style.overflow = "";
+        }, 300);
+      }
+
+      function checkoutCartWhatsApp() {
+        if (cartItems.length === 0) {
+          showToast("Keranjang masih kosong, pilih warna terlebih dahulu.");
+          return;
+        }
+
+        const name = document.getElementById("buyer-name").value.trim();
+        const address = document.getElementById("buyer-address").value.trim();
+        const note = document.getElementById("buyer-note").value.trim();
+
+        if (!name) {
+          showToast("Silakan isi Nama Penerima.");
+          document.getElementById("buyer-name").focus();
+          return;
+        }
+        if (!address) {
+          showToast("Silakan isi Alamat Lengkap pengiriman.");
+          document.getElementById("buyer-address").focus();
+          return;
+        }
+
+        const totalPcs = cartItems.reduce((acc, item) => acc + item.qty, 0);
+        const subtotal = totalPcs * UNIT_PRICE;
+        const discount = Math.floor(totalPcs / 2) * BUNDLE_SAVING_PER_PAIR;
+        const grandTotal = subtotal - discount;
+
+        const lines = cartItems
+          .map(
+            (it, i) =>
+              `${i + 1}. *${it.title}* (All Size) x ${it.qty} pcs (${formatIDR(it.price * it.qty)})`,
+          )
+          .join("\n");
+
+        let msg = `Halo Admin *IYANKA*, saya mau checkout pesanan berikut:\n\n`;
+        msg += `*PESANAN:*\n${lines}\n\n`;
+        msg += `Subtotal: ${formatIDR(subtotal)}\n`;
+        if (discount > 0) {
+          msg += `Potongan Bundel: -${formatIDR(discount)}\n`;
+        }
+        msg += `*Total: ${formatIDR(grandTotal)}* _(belum ongkir)_\n\n`;
+        msg += `*PENGIRIMAN:*\n`;
+        msg += `• Nama: ${name}\n`;
+        msg += `• Alamat: ${address}\n`;
+        if (note) msg += `• Catatan: ${note}\n`;
+        msg += `\nTerima kasih Kak!`;
+
+        window.open(buildWhatsAppUrl(msg), "_blank", "noopener,noreferrer");
+      }
+
+      // Boot
+      bindChannelLinks();
+      updateCalculatorUI();
+      renderCartUI();
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
